@@ -1,0 +1,391 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #000;
+}
+::-webkit-scrollbar-thumb {
+  background: #00ffcc;
+  border-radius: 10px;
+}
+
+body {
+  background-color: black;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 80px;
+  background-color: #1a1a1a;
+  padding: 25px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav .logo {
+  font-family: "Orbitron", sans-serif;
+  font-size: 28px;
+  color: #00ffcc;
+  text-shadow: 0 0 10px rgba(0, 255, 204, 0.5);
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 10px 15px;
+  position: relative;
+  transition: 0.3s;
+  position: relative;
+}
+
+nav ul li a::after {
+  content: "";
+  width: 0;
+  height: 3px;
+  border-radius: 5px;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  background: #00ffcc;
+  transform: translateX(-50%);
+  transition: 0.4s;
+}
+
+nav ul li a:hover::after {
+  width: 80%;
+}
+
+.hero {
+  display: flex;
+  padding: 50px 10%;
+  min-height: 90vh;
+  align-items: center;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+h1 {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+}
+
+.span {
+  color: #00ffcc;
+  margin-left: 10px;
+}
+
+.main-image {
+  flex: 1;
+  text-align: right;
+  transition: 0.5s;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.main-image img {
+  width: 100%;
+  max-width: 550px;
+  border-radius: 15px;
+  
+  filter: drop-shadow(0 0 0px transparent);
+  transition:
+    filter 0.3s ease,
+    transform 0.3s ease;
+  cursor: pointer;
+  display: block;
+}
+
+.main-image:hover {
+  transform: scale(1.03);
+  filter: drop-shadow(0 0 30px #00ffcc);
+}
+
+.button1,
+.button2 {
+  padding: 12px 25px;
+  background: #00ffcc;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 5px;
+}
+
+.button2{
+    margin-top: 10px;
+}
+
+.button1:hover,
+.button2:hover {
+  background: white;
+  box-shadow: 0 0 20px #00ffcc;
+  transform: translateY(-3px);
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 80px 10%;
+  background: #050505;
+  flex-wrap: wrap;
+}
+
+#checkBtn:hover {
+  background: #00ffcc;
+  box-shadow: 0 0 20px #00ffcc;
+  transform: translateY(-3px);
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  width: 280px;
+  border: 1px solid rgba(0, 255, 204, 0.1);
+  border-bottom: 3px solid #00ffcc;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.game-section {
+  padding: 100px 10%;
+  text-align: center;
+}
+
+.game-card {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 40px;
+  border-radius: 20px;
+  border: 1px solid rgba(0, 255, 204, 0.3);
+  max-width: 500px;
+  margin: 0 auto;
+  animation: floating 4s ease-in-out infinite;
+}
+
+@keyframes floating {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+.game-controls {
+  margin-top: 25px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+input {
+  padding: 10px;
+  background: #111;
+  border: 1px solid #00ffcc;
+  color: white;
+  border-radius: 5px;
+  outline: none;
+}
+
+#gameMessage {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #00ffcc;
+  min-height: 25px;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  nav ul {
+    display: none;
+  }
+}
+
+/* --- Mobile Responsive Code --- */
+
+@media (max-width: 768px) {
+  /* 1. Navigation ko adjust karein */
+  nav {
+    flex-direction: column;
+    height: auto;
+    padding: 15px;
+  }
+
+  nav ul {
+    margin: 15px 0;
+    gap: 10px;
+  }
+
+  nav ul li a {
+    font-size: 16px;
+    padding: 5px 10px;
+  }
+
+  /* 2. Hero Section: Image ko text ke niche layein */
+  .hero {
+    flex-direction: column-reverse; /* Image upar, text niche */
+    text-align: center;
+    padding: 30px 5%;
+    margin-top: 20px;
+  }
+
+  h1 {
+    font-size: 2.2rem; /* Mobile par heading choti */
+    justify-content: center;
+  }
+
+  .main-image {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .main-image img {
+    max-width: 90%; /* Image screen se bahar na jaye */
+  }
+
+  /* 3. Features Cards: Ek line mein ek card */
+  .features {
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 5%;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 320px;
+    margin-bottom: 20px;
+  }
+
+  /* 4. Game Section */
+  .game-card {
+    width: 95%;
+    padding: 25px 15px;
+  }
+
+  .game-controls {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  input#guessnumber {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .game-controls button {
+    width: 100%;
+  }
+}
+
+.main-footer {
+  background: #0a0a0a;
+  padding: 50px 10% 20px;
+  border-top: 1px solid rgba(0, 255, 204, 0.2);
+  text-align: center;
+  margin-top: 50px;
+}
+
+.footer-content h2 {
+  font-family: "Orbitron", sans-serif;
+  color: #00ffcc;
+  margin-bottom: 15px;
+}
+
+.social-links {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.social-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border: 1px solid #00ffcc;
+  padding: 8px 15px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  background: #00ffcc;
+  color: black;
+  box-shadow: 0 0 15px #00ffcc;
+}
+
+.footer-bottom {
+  margin-top: 30px;
+  font-size: 14px;
+  color: #666;
+  border-top: 1px solid #222;
+  padding-top: 20px;
+}
+
+/* Car Slide Animation */
+@keyframes slideInRight {
+  from {
+    transform: translateX(100px); /* 100px right se shuru hogi */
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0); /* Apni jagah par aa jayegi */
+    opacity: 1;
+  }
+}
+
+.main-image img {
+  /* ... aapka purana code ... */
+  animation: slideInRight 1.5s ease-out; /* 1.5 seconds mein car andar aayegi */
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.hero-text {
+  animation: slideInLeft 1.5s ease-out;
+}
