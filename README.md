@@ -1,38 +1,31 @@
 # 🏎️ NEON-GEAR | Phantom Edition
 
-**NEON-GEAR** ek high-end luxury automotive landing page hai jo "Phantom Edition" car ko showcase karta hai. Is project mein modern design, smooth animations aur ek interactive game ka istemal kiya gaya hai takay users ko ek premium experience mil sakay.
+**NEON-GEAR** is a high-end luxury automotive landing page showcasing the exclusive "Phantom Edition" car. This project features a modern design, smooth animations, and an interactive game to provide users with a premium digital experience.
 
 ## 🚀 Live Demo
-[https://abuzar-younas-codes.github.io/Neon-Gear-Landing-Page/]
+[View Live Project](https://abuzar-younas-codes.github.io/Neon-Gear-Landing-Page/)
 
 ## ✨ Features
-* **Modern UI/UX:** Futuristic dark theme jo neon accents (`#00ffcc`) ke saath design kiya gaya hai.
-* **Fully Responsive:** Desktop, Tablet aur Mobile devices ke liye mukammal taur par optimized.
-* **Interactive Mini-Game:** Ek "Lucky Guess Game" jahan users number guess karke 10% discount code jeet sakte hain.
-* **Smooth Animations:** * Hero section mein car aur text ke liye slide-in animations.
-    * Game card ke liye floating effect.
-    * Buttons aur images par hover effects aur glowing shadows.
-* **Smooth Scrolling:** Navigation links par click karne se smooth scrolling ka experience.
+- **Modern UI/UX:** A futuristic dark theme designed with vibrant neon accents (`#00ffcc`).
+- **Fully Responsive:** Completely optimized for Desktop, Tablet, and Mobile devices.
+- **Interactive Mini-Game:** Includes a "Lucky Guess Game" where users can win a 10% discount code.
+- **Smooth Animations:** Slide-in effects for the hero section and floating game cards.
+- **Smooth Scrolling:** Enhanced navigation with seamless scroll-to-section links.
 
 ## 🛠️ Tech Stack
-* **HTML5:** Semantic structure ke liye.
-* **CSS3:** Custom styling, Flexbox, Animations aur Media Queries.
-* **JavaScript (ES6):** Game logic aur DOM manipulation.
-* **Google Fonts:** 'Orbitron' aur 'Poppins' ka istemal.
+- **HTML5:** For semantic structure.
+- **CSS3:** Custom styling, Flexbox, Animations, and Media Queries.
+- **JavaScript (ES6):** For game logic and DOM manipulation.
+- **Google Fonts:** Featuring 'Orbitron' and 'Poppins' for a sleek aesthetic.
 
 ## 🎮 Lucky Guess Game Logic
-Game ek random number ($1-100$) generate karta hai. User ko feedback milta hai:
-* **Too High:** Agar input number bada ho.
-* **Too Low:** Agar input number chota ho.
-* **Jackpot:** Sahi guess par discount code (`NEON10`) show hota hai.
+The game generates a random number between 1 and 100. Users receive real-time feedback:
+- **Too High:** If the input is greater than the target.
+- **Too Low:** If the input is lower than the target.
+- **Jackpot:** Upon a correct guess, the discount code (`NEON10`) is revealed!
 
 ## 📁 Project Structure
 ```text
-├── index.html      # Website ka structure
-├── index.css       # Styling aur animations
-└── index.js        # Game logic aur interactions
-
- Designed By Abuzar Younas © 2026 NEON-GEAR | All Rights Reserved.
- 
- 
- 
+├── index.html      # Website structure
+├── index.css       # Styling and animations
+└── index.js        # Game logic and interactions
